@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+        <!-- Edit Order Date Group -->
+        <record id="group_edit_order_date" model="res.groups">
+            <field name="name">Edit Order Date</field>
+
+            <field name="comment">Allow users to edit the order date in quotations and orders</field>
+        </record>
+</odoo>

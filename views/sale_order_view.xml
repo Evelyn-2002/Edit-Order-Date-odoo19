@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Sale Order Form View -->
+    <record id="view_order_form_edit_date" model="ir.ui.view">
+        <field name="name">sale.order.form.edit.date</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- Only users with this group can edit the field -->
+            <xpath expr="//field[@name='date_order']" position="attributes">
+                <attribute name="groups">edit_order_date.group_edit_order_date</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Sale Quotation Form View -->
+    <record id="view_quotation_form_edit_date" model="ir.ui.view">
+        <field name="name">sale.quotation.form.edit.date</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- Only users with this group can edit the field -->
+            <xpath expr="//field[@name='date_order']" position="attributes">
+                <attribute name="groups">edit_order_date.group_edit_order_date</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>
